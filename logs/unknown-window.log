@@ -1,0 +1,956 @@
+2025-10-27 05:56:01 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-27 05:56:05 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-27 05:56:05 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-10-27 05:56:06 [warn] [Intercom] The App ID in your code snippet has not been set. Set it to your App ID found in settings to complete installation: https://app.intercom.com/a/apps/_/settings/web
+2025-10-27 05:57:48 [error]  ERROR  [Statsig] Failed to parse EvaluationResponse
+2025-10-27 05:57:50 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-27 05:57:50 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-10-27 05:57:51 [error] `DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+2025-10-27 05:57:51 [warn] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+2025-10-28 03:55:48 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-28 03:55:48 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-28 03:55:48 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-10-28 04:04:22 [error] `DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+2025-10-28 04:04:22 [warn] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+2025-10-28 04:45:25 [error] `DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+2025-10-28 04:45:25 [warn] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+2025-10-28 04:45:52 [error] `DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+2025-10-28 04:45:52 [warn] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+2025-10-28 04:51:40 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-28 04:51:40 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-28 04:51:40 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-10-28 04:55:30 [warn] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+2025-10-28 04:59:44 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 04:59:47 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 04:59:47 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 04:59:47 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 04:59:47 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 04:59:48 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 04:59:48 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 04:59:48 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 04:59:48 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 04:59:48 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 04:59:48 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 04:59:49 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 04:59:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 04:59:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 04:59:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 04:59:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 04:59:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 04:59:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 04:59:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 04:59:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 04:59:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 04:59:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 04:59:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 04:59:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 04:59:59 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:01 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:01 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:01 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:01 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:04 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:04 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:04 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:04 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:04 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:04 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:04 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:04 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:04 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:04 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:04 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:05 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:08 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:13 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:13 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:13 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:14 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:14 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:14 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:14 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:14 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-28 05:00:14 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 05:39:09 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-29 05:39:09 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-29 05:39:09 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-10-29 05:39:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 05:39:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 05:39:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 05:39:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 05:39:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 05:39:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 05:39:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 05:39:36 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 05:39:36 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 05:39:41 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 05:39:42 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 05:39:48 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 05:39:48 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 05:39:48 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 05:39:49 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 05:39:49 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 05:39:49 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 05:39:49 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 05:39:49 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 05:39:49 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 05:39:49 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 05:39:49 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 05:39:50 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 05:39:50 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:03:26 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-29 06:03:27 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-29 06:03:27 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-10-29 06:05:01 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-29 06:05:01 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-10-29 06:05:01 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-10-29 06:07:26 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:26 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:26 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:26 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:26 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:26 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:26 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:34 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:34 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:34 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:34 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:34 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:34 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:34 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:34 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:34 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:34 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:34 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:37 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:38 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:38 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:38 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:38 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:38 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:39 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:43 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:44 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:44 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:44 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:44 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:45 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:48 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:51 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:51 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:51 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:51 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:51 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:07:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:11 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:17 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:17 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:17 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:17 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:17 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:17 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:17 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:17 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:18 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:18 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:22 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:22 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:27 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:32 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:32 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:32 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:32 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:33 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:42 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:42 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:42 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:42 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:42 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:46 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:47 [error] ResizeObserver loop completed with undelivered notifications.
+2025-10-29 06:13:50 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-01 05:43:02 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-01 05:43:03 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-01 05:43:03 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-11-01 05:43:10 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 05:43:10 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 05:43:10 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 05:43:10 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 05:43:10 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 05:43:10 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 05:43:10 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 05:43:10 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 05:43:10 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 05:43:10 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 05:43:10 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 05:43:10 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 05:43:10 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 05:43:10 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 20:05:57 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-01 20:05:58 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-01 20:05:58 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-11-01 20:06:05 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 20:06:05 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 20:06:05 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 20:06:05 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 20:06:05 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 20:06:05 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 20:06:05 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 20:06:05 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 20:06:05 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 20:06:05 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 20:06:05 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 20:06:05 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 20:06:05 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-01 20:06:05 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-02 07:49:36 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-02 07:49:36 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-02 07:49:36 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-11-02 08:02:16 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-02 08:02:16 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-02 08:02:16 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-11-02 08:03:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 08:03:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 08:03:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 08:03:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 08:03:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 08:03:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 08:03:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 08:03:07 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 08:03:07 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 08:03:12 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 08:03:16 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 08:03:16 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 08:03:16 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 08:03:16 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 08:03:17 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 08:03:17 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 08:03:19 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 08:03:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 08:03:22 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 08:03:22 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 08:03:22 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 08:03:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 08:03:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 08:03:27 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 08:04:25 [error] [COMPLETION] Request failed Error: parent_message_uuid: Input should be a valid UUID, invalid character: expected an optional prefix of `urn:uuid:` followed by [0-9a-fA-F-], found `n` at 1
+2025-11-02 08:04:25 [error] [COMPLETION] Not retryable error, throwing
+2025-11-02 08:18:03 [error] [COMPLETION] Request failed Error: Request timeout
+2025-11-02 08:18:03 [error] [COMPLETION] Not retryable error, throwing
+2025-11-02 08:18:04 [error] Uncaught (in promise) TypeError: Cannot read properties of null (reading 'setEditable')
+2025-11-02 11:43:54 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-02 11:43:54 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-02 11:43:54 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-11-02 11:44:33 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:33 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:33 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:33 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:33 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:33 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:33 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:34 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:34 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:37 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:38 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:59 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:59 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:59 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:59 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:59 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:59 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:59 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:59 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:59 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:59 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:59 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:44:59 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:45:00 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:45:00 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:45:00 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:45:42 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:45:49 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:45:49 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:45:49 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:45:49 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:45:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:45:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 11:45:58 [error] [COMPLETION] Request failed Error: Content block index did not match the expected index
+2025-11-02 11:45:58 [error] [COMPLETION] Non-API stream error Error: Content block index did not match the expected index
+2025-11-02 11:45:58 [error] Uncaught (in promise) Error: Content block index did not match the expected index
+2025-11-02 15:00:04 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-02 15:00:04 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-02 15:00:04 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-11-02 15:07:11 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-02 15:07:11 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-02 15:07:11 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-11-02 15:07:27 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:14:50 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-02 15:14:50 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-02 15:14:50 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-11-02 15:15:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:15:56 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:18 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:18 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:18 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:18 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:18 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:18 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:18 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:19 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:22 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:24 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:16:24 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-02 15:19:33 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-02 15:19:33 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-02 15:19:33 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-11-02 15:20:56 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-02 15:20:56 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-02 15:20:56 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-11-02 15:25:55 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-02 15:25:55 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-02 15:25:55 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-11-02 15:28:13 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-02 15:28:13 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-02 15:28:13 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-11-03 05:29:31 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-03 05:29:32 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-03 05:29:32 [warn] An iframe which has both allow-scripts and allow-same-origin for its sandbox attribute can escape its sandboxing.
+2025-11-08 08:43:44 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-08 08:43:58 [error] `DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+2025-11-08 08:43:58 [warn] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+2025-11-08 08:45:22 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-08 09:41:11 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-08 09:41:59 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-08 09:55:21 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-08 10:01:04 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-08 10:03:06 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-08 10:04:57 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:04:57 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:04:57 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:04:57 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:04:57 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:04:57 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:04:57 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:04:58 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:04:58 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:01 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:24 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:24 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:24 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:24 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:24 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:27 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:27 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:27 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:27 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:27 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:27 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:27 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:28 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:38 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:38 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:38 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:38 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:38 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:43 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:43 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:43 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:43 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:43 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:43 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:43 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:43 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:43 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:43 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:43 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:43 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:43 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:43 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:43 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:43 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:47 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:47 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:47 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:47 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:47 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:47 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:47 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:47 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:47 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:50 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:56 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:56 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:05:56 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:06:01 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:06:01 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:06:01 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:06:01 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:06:01 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:06:01 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:06:01 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:06:01 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:06:01 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:06:01 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:06:05 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:06:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:13:48 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-08 10:18:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:18:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:18:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:18:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:18:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:18:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:18:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:18:55 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:18:55 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:18:55 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:18:58 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:18:58 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:02 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:03 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:05 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:05 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:05 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:05 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:05 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:05 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:05 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:05 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:05 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:05 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:05 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:05 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:05 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:05 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:05 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:06 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:07 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:07 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:07 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:07 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:07 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:07 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:07 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:10 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:11 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:11 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:11 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:11 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:11 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:15 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:16 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:16 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:19 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:19 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:19 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:24 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:24 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:24 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:24 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-08 10:19:26 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-24 04:43:52 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-24 04:45:16 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-24 04:45:19 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-24 04:45:19 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-24 04:45:19 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-24 04:45:20 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-24 04:45:20 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-24 04:45:20 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-24 04:45:20 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-24 04:45:20 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-24 04:45:20 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-24 04:45:20 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-24 04:45:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-24 04:45:21 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-24 04:45:22 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-24 04:45:22 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-24 04:45:22 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-24 04:45:22 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-24 04:45:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-24 04:45:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-24 04:45:23 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-24 04:45:24 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-24 04:45:24 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:49:58 [warn] Error with Permissions-Policy header: Unrecognized feature: 'web-share'.
+2025-11-27 19:50:09 [error] `DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+2025-11-27 19:50:09 [warn] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+2025-11-27 19:50:27 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:50:31 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:50:32 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:50:32 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:50:32 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:50:36 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:50:37 [error] Refused to connect to 'https://a-api.anthropic.com/v1/m' because it violates the following Content Security Policy directive: "connect-src 'self' https://api.segment.io https://*.segment.io https://*.segment.com https://a-cdn.anthropic.com https://*.google.com https://*.facebook.com https://*.facebook.net https://*.doubleclick.net".
+
+2025-11-27 19:50:37 [error] Fetch API cannot load https://a-api.anthropic.com/v1/m. Refused to connect because it violates the document's Content Security Policy.
+2025-11-27 19:50:37 [error] Error sending segment performance metrics TypeError: Failed to fetch
+2025-11-27 19:50:38 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:50:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-27 19:50:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-27 19:50:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-27 19:50:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-27 19:50:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-27 19:50:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-27 19:50:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-27 19:50:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-27 19:50:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-27 19:50:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-27 19:50:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-27 19:50:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-27 19:50:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-27 19:50:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-27 19:50:42 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:50:49 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:50:49 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:50:50 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:50:51 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:50:51 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:50:51 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:50:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:50:53 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:50:53 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:50:53 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:50:53 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:50:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:50:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:50:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:50:55 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:50:55 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:53:49 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:53:49 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:53:49 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:53:49 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:53:49 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:53:49 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:53:50 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:53:50 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:53:50 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:53:50 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:53:50 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:53:51 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:53:51 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:53:51 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:53:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:53:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:53:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:53:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:53:52 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:53:53 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:53:53 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:53:53 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:53:53 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:53:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:53:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:53:54 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:54:25 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:54:25 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:54:25 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:54:25 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:54:25 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:54:25 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:54:26 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:54:26 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:54:32 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:54:33 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:54:34 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:54:34 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:54:34 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:54:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:54:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:54:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:54:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:54:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:54:35 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 19:54:36 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 20:06:13 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 20:06:17 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 20:06:17 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 20:06:17 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 20:06:17 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 20:06:17 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 20:06:17 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 20:06:17 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 20:06:18 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 20:06:18 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 20:06:19 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 20:06:19 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 20:06:19 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 20:06:19 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 20:06:19 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 20:06:19 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 20:06:19 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 20:06:19 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 20:06:20 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 20:06:20 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 20:06:20 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-27 20:06:20 [error] ResizeObserver loop completed with undelivered notifications.
+2025-11-28 09:02:39 [error] Refused to connect to 'https://a-api.anthropic.com/v1/m' because it violates the following Content Security Policy directive: "connect-src 'self' https://api.segment.io https://*.segment.io https://*.segment.com https://a-cdn.anthropic.com https://*.google.com https://*.facebook.com https://*.facebook.net https://*.doubleclick.net".
+
+2025-11-28 09:02:39 [error] Fetch API cannot load https://a-api.anthropic.com/v1/m. Refused to connect because it violates the document's Content Security Policy.
+2025-11-28 09:02:39 [error] Error sending segment performance metrics TypeError: Failed to fetch
+2025-11-28 09:02:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 09:02:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 09:02:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 09:02:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 09:02:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 09:02:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 09:02:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 09:02:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 09:02:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 09:02:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 09:02:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 09:02:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 09:02:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 09:02:40 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 18:25:12 [error] Refused to connect to 'https://a-api.anthropic.com/v1/m' because it violates the following Content Security Policy directive: "connect-src 'self' https://api.segment.io https://*.segment.io https://*.segment.com https://a-cdn.anthropic.com https://*.google.com https://*.facebook.com https://*.facebook.net https://*.doubleclick.net".
+
+2025-11-28 18:25:12 [error] Fetch API cannot load https://a-api.anthropic.com/v1/m. Refused to connect because it violates the document's Content Security Policy.
+2025-11-28 18:25:12 [error] Error sending segment performance metrics TypeError: Failed to fetch
+2025-11-28 18:25:54 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 18:25:54 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 18:25:54 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 18:25:54 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 18:25:54 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 18:25:54 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 18:25:54 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 18:25:54 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 18:25:54 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 18:25:54 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 18:25:54 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 18:25:54 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 18:25:54 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 18:25:54 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2025-11-28 18:42:21 [warn] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}.
+2025-11-28 18:42:34 [warn] ProseMirror expects the CSS white-space property to be set, preferably to 'pre-wrap'. It is recommended to load style/prosemirror.css from the prosemirror-view package.
+2026-02-08 08:41:26 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: ["account_profile"] data is undefined
+2026-02-08 08:41:27 [warn] [Intercom] The App ID in your code snippet has not been set. Set it to your App ID found in settings to complete installation: https://app.intercom.com/a/apps/_/settings/web
+2026-02-08 08:41:32 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: ["referral"] data is undefined
+2026-02-08 08:43:30 [error]  ERROR  [Statsig] Failed to parse EvaluationResponse
+2026-02-08 08:44:03 [error] Refused to connect to 'https://a-api.anthropic.com/v1/m' because it violates the following Content Security Policy directive: "connect-src 'self' https://api.segment.io https://*.segment.io https://*.segment.com https://a-cdn.anthropic.com https://*.google.com https://*.facebook.com https://*.facebook.net https://*.doubleclick.net".
+
+2026-02-08 08:44:03 [error] Fetch API cannot load https://a-api.anthropic.com/v1/m. Refused to connect because it violates the document's Content Security Policy.
+2026-02-08 08:44:03 [error] Error sending segment performance metrics TypeError: Failed to fetch
+2026-02-08 08:44:44 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2026-02-08 08:44:44 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2026-02-08 08:44:44 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2026-02-08 08:44:44 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2026-02-08 08:44:44 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2026-02-08 08:44:44 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2026-02-08 08:44:44 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2026-02-08 08:44:44 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2026-02-08 08:44:44 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2026-02-08 08:44:44 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2026-02-08 08:44:44 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2026-02-08 08:44:44 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2026-02-08 08:44:44 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2026-02-08 08:44:44 [error] Error compiling schema, function code: var refVal1 = refVal[1]; var validate = function(data, dataPath, parentData, parentDataProperty, rootData) { 'use strict';  var vErrors = null;  var errors = 0;      if (rootData === undefined) rootData = data;      var errs_1 = errors;    var errs_2 = errors; if ((typeof data !== "number" || (data % 1) || data !== data)) {  validate.errors = [ { keyword: 'type' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/type' , params: { type: 'integer' }  , message: 'should be integer'  } ]; return false;  }  if ((typeof data === "number")) {    if (  data < 0 || data !== data) {  validate.errors = [ { keyword: 'minimum' , dataPath: (dataPath || '') + "" , schemaPath: '#/definitions/nonNegativeInteger/minimum' , params: { comparison: '>=', limit: 0, exclusive: false }  , message: 'should be >= 0' } ]; return false;  }  else {   }  }  if (errors === errs_2) {  }  var valid2 = errors === errs_2;  if (valid2) {   } if (errors === errs_1) {  }  var valid1 = errors === errs_1;  if (valid1) {     }  if (errors === 0) {  }  validate.errors = vErrors;  return errors === 0;        }; return validate;
+2026-02-08 08:45:05 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Failed to connect to Google Drive
+2026-02-08 11:36:05 [warn] ProseMirror expects the CSS white-space property to be set, preferably to 'pre-wrap'. It is recommended to load style/prosemirror.css from the prosemirror-view package.
+2026-02-19 20:08:07 [warn] MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 $eipc_message$_f9740a6e-4abb-48d0-b501-8a4cedf6a4bf_$_claude.web_$_AutoUpdater_$_updaterState_$store$_update listeners added. Use emitter.setMaxListeners() to increase limit
+2026-02-19 20:08:16 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Error invoking remote method '$eipc_message$_f9740a6e-4abb-48d0-b501-8a4cedf6a4bf_$_claude.web_$_CustomPlugins_$_listAvailablePlugins': Error: VM service not running. Start cowork-svc.exe with elevated privileges.
+2026-02-19 20:08:40 [error] Connecting to 'https://a-api.anthropic.com/v1/m' violates the following Content Security Policy directive: "connect-src 'self' https://api.segment.io https://*.segment.io https://*.segment.com https://a-cdn.anthropic.com https://*.google.com https://*.facebook.com https://*.facebook.net https://*.doubleclick.net". The action has been blocked.
+2026-02-19 20:08:40 [error] Fetch API cannot load https://a-api.anthropic.com/v1/m. Refused to connect because it violates the document's Content Security Policy.
+2026-02-19 20:08:40 [error] Error sending segment performance metrics TypeError: Failed to fetch
+2026-02-19 20:09:14 [warn] MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 $eipc_message$_f9740a6e-4abb-48d0-b501-8a4cedf6a4bf_$_claude.web_$_AutoUpdater_$_updaterState_$store$_update listeners added. Use emitter.setMaxListeners() to increase limit
+2026-02-19 20:09:24 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Error invoking remote method '$eipc_message$_f9740a6e-4abb-48d0-b501-8a4cedf6a4bf_$_claude.web_$_CustomPlugins_$_listAvailablePlugins': Error: VM service not running. Start cowork-svc.exe with elevated privileges.
+2026-02-19 20:09:41 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Error invoking remote method '$eipc_message$_f9740a6e-4abb-48d0-b501-8a4cedf6a4bf_$_claude.web_$_CustomPlugins_$_listAvailablePlugins': Error: VM service not running. Start cowork-svc.exe with elevated privileges.
+2026-02-19 20:09:49 [error] Connecting to 'https://a-api.anthropic.com/v1/m' violates the following Content Security Policy directive: "connect-src 'self' https://api.segment.io https://*.segment.io https://*.segment.com https://a-cdn.anthropic.com https://*.google.com https://*.facebook.com https://*.facebook.net https://*.doubleclick.net". The action has been blocked.
+2026-02-19 20:09:49 [error] Fetch API cannot load https://a-api.anthropic.com/v1/m. Refused to connect because it violates the document's Content Security Policy.
+2026-02-19 20:09:49 [error] Error sending segment performance metrics TypeError: Failed to fetch
+2026-02-21 08:24:39 [warn] MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 $eipc_message$_71ccaa7e-90b5-4a18-9b8b-fe9e5261c689_$_claude.web_$_AutoUpdater_$_updaterState_$store$_update listeners added. Use emitter.setMaxListeners() to increase limit
+2026-02-21 08:24:45 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Error invoking remote method '$eipc_message$_71ccaa7e-90b5-4a18-9b8b-fe9e5261c689_$_claude.web_$_CustomPlugins_$_listAvailablePlugins': Error: VM is not running. Start a conversation first.
+2026-02-21 08:25:03 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Error invoking remote method '$eipc_message$_71ccaa7e-90b5-4a18-9b8b-fe9e5261c689_$_claude.web_$_CustomPlugins_$_listAvailablePlugins': Error: VM is not running. Start a conversation first.
+2026-02-21 08:25:14 [error] Connecting to 'https://a-api.anthropic.com/v1/m' violates the following Content Security Policy directive: "connect-src 'self' https://api.segment.io https://*.segment.io https://*.segment.com https://a-cdn.anthropic.com https://*.google.com https://*.facebook.com https://*.facebook.net https://*.doubleclick.net". The action has been blocked.
+2026-02-21 08:25:14 [error] Fetch API cannot load https://a-api.anthropic.com/v1/m. Refused to connect because it violates the document's Content Security Policy.
+2026-02-21 08:25:14 [error] Error sending segment performance metrics TypeError: Failed to fetch
+2026-02-23 19:56:04 [warn] MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 $eipc_message$_8d67bb24-adc3-4498-9b7c-fb62a74f56c7_$_claude.web_$_AutoUpdater_$_updaterState_$store$_update listeners added. Use emitter.setMaxListeners() to increase limit
+2026-02-23 19:56:11 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Error invoking remote method '$eipc_message$_8d67bb24-adc3-4498-9b7c-fb62a74f56c7_$_claude.web_$_CustomPlugins_$_listAvailablePlugins': Error: VM is not running. Start a conversation first.
+2026-02-23 19:56:49 [error] [MCP] Could not connect to MCP server mcp-registry Error: Error invoking remote method 'connect-to-mcp-server': Error: Already connected to a transport. Call close() before connecting to a new transport, or use a separate Protocol instance per connection.
+2026-02-23 19:56:56 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Error invoking remote method '$eipc_message$_8d67bb24-adc3-4498-9b7c-fb62a74f56c7_$_claude.web_$_CustomPlugins_$_listAvailablePlugins': Error: VM is not running. Start a conversation first.
+2026-02-23 19:57:05 [error] [MCP] Could not connect to MCP server mcp-registry Error: Error invoking remote method 'connect-to-mcp-server': Error: Already connected to a transport. Call close() before connecting to a new transport, or use a separate Protocol instance per connection.
+2026-02-23 19:57:14 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Error invoking remote method '$eipc_message$_8d67bb24-adc3-4498-9b7c-fb62a74f56c7_$_claude.web_$_CustomPlugins_$_listAvailablePlugins': Error: VM is not running. Start a conversation first.
+2026-02-24 18:20:19 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Error invoking remote method '$eipc_message$_85ccc36b-ec2b-4d65-9d1b-e6774a946207_$_claude.web_$_CustomPlugins_$_listAvailablePlugins': Error: VM is not running. Start a conversation first.
+2026-02-24 18:24:35 [error] [MCP] Could not connect to MCP server mcp-registry Error: Error invoking remote method 'connect-to-mcp-server': Error: Already connected to a transport. Call close() before connecting to a new transport, or use a separate Protocol instance per connection.
+2026-02-24 18:24:38 [error] [COMPLETION] Request failed Error: Overloaded
+2026-02-24 18:24:43 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Error invoking remote method '$eipc_message$_85ccc36b-ec2b-4d65-9d1b-e6774a946207_$_claude.web_$_CustomPlugins_$_listAvailablePlugins': Error: VM is not running. Start a conversation first.
+2026-02-24 18:24:49 [error] [COMPLETION] Request failed Error: Overloaded
+2026-02-24 18:24:58 [error] [COMPLETION] Request failed Error: Overloaded
+2026-02-24 18:25:08 [warn] [COMPLETION] Request aborted during backoff, stopping retries
+2026-02-24 18:25:08 [error] [COMPLETION] Non-API stream error [object DOMException]
+2026-02-24 18:26:01 [error] [COMPLETION] Request failed Error: Overloaded
+2026-02-24 18:26:07 [error] [COMPLETION] Request failed Error: Overloaded
+2026-02-24 18:26:17 [error] [COMPLETION] Request failed Error: Overloaded
+2026-02-24 18:26:30 [error] [COMPLETION] Request failed Error: Overloaded
+2026-02-24 18:26:49 [error] [COMPLETION] Request failed Error: Overloaded
+2026-02-24 18:27:15 [error] [COMPLETION] Request failed Error: Overloaded
+2026-02-24 18:27:55 [error] [COMPLETION] Request failed Error: Overloaded
+2026-02-24 18:28:52 [error] [COMPLETION] Request failed Error: Overloaded
+2026-02-24 18:30:16 [error] [COMPLETION] Request failed Error: Overloaded
+2026-02-24 18:32:28 [error] [COMPLETION] Request failed Error: Overloaded
+2026-02-24 18:32:28 [warn] [COMPLETION] message_store_sync_blocked [object Object]
+2026-02-24 18:38:34 [error] Uncaught Error: Key not found: new-human-message-uuid-3bcc2f1d-29ac-4dbd-a503-0e030508a238
+2026-02-24 18:38:44 [warn] [COMPLETION] message_store_sync_loss_accepted [object Object]
+2026-02-27 06:50:01 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Error invoking remote method '$eipc_message$_a9cf5abb-00ca-4f9a-86b0-96a920c373db_$_claude.web_$_CustomPlugins_$_listAvailablePlugins': Error: VM is not running. Start a conversation first.
+2026-02-27 06:50:28 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Error invoking remote method '$eipc_message$_a9cf5abb-00ca-4f9a-86b0-96a920c373db_$_claude.web_$_CustomPlugins_$_listAvailablePlugins': Error: VM is not running. Start a conversation first.
+2026-02-27 07:51:06 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Error invoking remote method '$eipc_message$_a9cf5abb-00ca-4f9a-86b0-96a920c373db_$_claude.web_$_CustomPlugins_$_listAvailablePlugins': Error: VM is not running. Start a conversation first.
+2026-02-28 06:43:09 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Error invoking remote method '$eipc_message$_8da60cf1-ffca-4300-be84-6af2f603bd1c_$_claude.web_$_CustomPlugins_$_listAvailablePlugins': Error: VM is not running. Start a conversation first.
+2026-02-28 06:44:34 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Error invoking remote method '$eipc_message$_8da60cf1-ffca-4300-be84-6af2f603bd1c_$_claude.web_$_CustomPlugins_$_listAvailablePlugins': Error: VM is not running. Start a conversation first.
+2026-02-28 06:45:04 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Error invoking remote method '$eipc_message$_8da60cf1-ffca-4300-be84-6af2f603bd1c_$_claude.web_$_CustomPlugins_$_listAvailablePlugins': Error: VM is not running. Start a conversation first.
+2026-02-28 13:29:44 [error]  ERROR  [Statsig] A networking error occurred during POST request to https://statsig.anthropic.com/v1/rgstr?k=client-U9UUxwLKFe7SJXyDnolyBR2xZtEP8m1pN2uptqkJ5qP&st=javascript-client-react&sv=3.12.1&t=1772265584012&sid=ec4e5115-6c93-46fe-a11b-1ef13c318c34&ec=2. TypeError: Failed to fetch (statsig.anthropic.com) TypeError: Failed to fetch (statsig.anthropic.com)
+2026-02-28 13:29:44 [warn]   WARN  [Statsig] Failed to flush events.
+2026-02-28 14:32:52 [error]  ERROR  [Statsig] A networking error occurred during POST request to https://statsig.anthropic.com/v1/rgstr?k=client-U9UUxwLKFe7SJXyDnolyBR2xZtEP8m1pN2uptqkJ5qP&st=javascript-client-react&sv=3.12.1&t=1772269372045&sid=35d635ff-24cf-4900-a779-1865ce6a3d91&ec=1. TypeError: Failed to fetch (statsig.anthropic.com) TypeError: Failed to fetch (statsig.anthropic.com)
+2026-02-28 14:32:52 [warn]   WARN  [Statsig] Failed to flush events.
+2026-02-28 14:33:37 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Error invoking remote method '$eipc_message$_8da60cf1-ffca-4300-be84-6af2f603bd1c_$_claude.web_$_CustomPlugins_$_listAvailablePlugins': Error: VM is not running. Start a conversation first.
+2026-02-28 14:33:57 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:00 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:11 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:12 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:12 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:12 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:12 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:12 [error] [REACT_QUERY_CLIENT] QueryClient error: TypeError: Failed to fetch (claude.ai)
+2026-02-28 14:34:16 [error]  ERROR  [Statsig] A networking error occurred during POST request to https://statsig.anthropic.com/v1/rgstr?k=client-U9UUxwLKFe7SJXyDnolyBR2xZtEP8m1pN2uptqkJ5qP&st=javascript-client-react&sv=3.12.1&t=1772269456260&sid=35d635ff-24cf-4900-a779-1865ce6a3d91&ec=4. TypeError: Failed to fetch (statsig.anthropic.com) TypeError: Failed to fetch (statsig.anthropic.com)
+2026-02-28 14:34:16 [warn]   WARN  [Statsig] Failed to flush events.
+2026-02-28 14:34:34 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Error invoking remote method '$eipc_message$_8da60cf1-ffca-4300-be84-6af2f603bd1c_$_claude.web_$_CustomPlugins_$_listAvailablePlugins': Error: VM is not running. Start a conversation first.
+2026-03-06 06:31:20 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Error invoking remote method '$eipc_message$_8da60cf1-ffca-4300-be84-6af2f603bd1c_$_claude.web_$_CustomPlugins_$_listAvailablePlugins': Error: VM is not running. Start a conversation first.
+2026-03-06 06:31:34 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Error invoking remote method '$eipc_message$_8da60cf1-ffca-4300-be84-6af2f603bd1c_$_claude.web_$_CustomPlugins_$_listAvailablePlugins': Error: VM is not running. Start a conversation first.
+2026-03-06 06:31:44 [error] `DialogContent` requires a `DialogTitle` for the component to be accessible for screen reader users.
+
+If you want to hide the `DialogTitle`, you can wrap it with our VisuallyHidden component.
+
+For more information, see https://radix-ui.com/primitives/docs/components/dialog
+2026-03-06 06:31:49 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Error invoking remote method '$eipc_message$_8da60cf1-ffca-4300-be84-6af2f603bd1c_$_claude.web_$_CustomPlugins_$_listAvailablePlugins': Error: VM is not running. Start a conversation first.
+2026-03-06 06:38:59 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Error invoking remote method '$eipc_message$_8da60cf1-ffca-4300-be84-6af2f603bd1c_$_claude.web_$_CustomPlugins_$_listAvailablePlugins': Error: VM is not running. Start a conversation first.
+2026-03-06 06:42:26 [warn] ProseMirror expects the CSS white-space property to be set, preferably to 'pre-wrap'. It is recommended to load style/prosemirror.css from the prosemirror-view package.
+2026-03-06 09:06:28 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Error invoking remote method '$eipc_message$_8da60cf1-ffca-4300-be84-6af2f603bd1c_$_claude.web_$_CustomPlugins_$_listAvailablePlugins': Error: VM is not running. Start a conversation first.
+2026-03-07 07:10:14 [warn] ProseMirror expects the CSS white-space property to be set, preferably to 'pre-wrap'. It is recommended to load style/prosemirror.css from the prosemirror-view package.
+2026-03-07 10:47:23 [warn] [COMPLETION] message_store_sync_blocked [object Object]
+2026-03-07 16:50:30 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Artifact not found
+2026-03-07 17:19:28 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Artifact not found
+2026-03-07 17:23:45 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Artifact not found
+2026-03-07 17:29:59 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Artifact not found
+2026-03-07 18:47:58 [error] [REACT_QUERY_CLIENT] QueryClient error: Error: Artifact not found
+2026-03-08 04:18:14 [error] Connecting to 'https://a-api.anthropic.com/v1/m' violates the following Content Security Policy directive: "connect-src 'self' https://api.segment.io https://*.segment.io https://*.segment.com https://a-cdn.anthropic.com https://*.google.com https://*.facebook.com https://*.facebook.net https://*.doubleclick.net". The action has been blocked.
+2026-03-08 04:18:14 [error] Fetch API cannot load https://a-api.anthropic.com/v1/m. Refused to connect because it violates the document's Content Security Policy.
+2026-03-08 04:18:14 [error] Error sending segment performance metrics TypeError: Failed to fetch
